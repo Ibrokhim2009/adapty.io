@@ -733,11 +733,12 @@ function Navbar() {
             </SheetTrigger>
 
             <SheetContent
-              
               side="right"
-              className="w-full mt-20 sm:w-[400px] p-0"
+              className={`w-full ${
+                isScrolled ? "mt-10" : "mt-20"
+              }  sm:w-[400px] p-0`}
             >
-              <div className="flex flex-col h-[calc(100%-80px)]">
+              <div className={`flex flex-col h-[calc(100%-80px)]`}>
                 {/* Mobile Menu Content */}
                 <div className="flex-1 overflow-y-auto p-4">
                   <Accordion type="single" collapsible className="w-full">
